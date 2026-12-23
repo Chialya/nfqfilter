@@ -1,7 +1,7 @@
 # AGENTS.md – NFQfilter
 
 Einstieg für KI-Agenten und Entwickler. Details stehen in `agents/`; lies nur die Datei zu deinem Thema.
-Stand der Analyse: Version 13.6, Commit `f87f799`, 2026-12-23.
+Stand der Analyse: Version 13.6, Commit `63628d6`, 2026-12-23.
 
 ## Was das Projekt ist
 
